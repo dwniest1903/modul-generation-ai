@@ -1,0 +1,21 @@
+case_id,question,ground_truth,answer,faithfulness,answer_relevance,context_recall
+1,What are the three stages of RAG?,"Indexing, Retrieval, and Generation.","The three stages of RAG are offline Indexing, online Retrieval, and online Generation.",1.0,1.0,0.0
+2,Which RAG stage runs offline?,Indexing runs offline.,Offline Indexing,0.0,1.0,0.0
+3,What chunk size works well for dense technical text?,256 to 512 tokens.,A recommended chunk size of 256 to 512 tokens works well for dense technical text.,1.0,1.0,0.0
+4,What chunk size is recommended for Q&A?,128 to 256 tokens.,The recommended chunk size for Q&A is 128 to 256 tokens.,0.0,1.0,0.0
+5,How much overlap percentage is recommended?,10 to 15 percent.,A chunk overlap of 10 to 15 percent is recommended.,1.0,1.0,1.0
+6,Why do we use chunk overlap?,To preserve context across split boundaries.,We use chunk overlap to preserve context across split boundaries.,1.0,1.0,0.0
+7,What causes a stale index in RAG?,Not updating the vector database with new or edited documents.,A stale index in RAG occurs when the vector database is not updated with new or edited documents.,1.0,1.0,0.0
+8,What is the range of cosine distance in ChromaDB?,From 0 (identical) to 2 (opposite).,The range of cosine distance in ChromaDB is from 0 (identical) to 2 (opposite).,1.0,1.0,0.0
+9,What does a cosine distance of 0 mean in ChromaDB?,The vectors are identical.,A cosine distance of 0 in ChromaDB indicates that the two items being compared are identical.,1.0,1.0,0.0
+10,How does HyDE retrieve documents?,It generates a hypothetical answer document first and embeds it.,HyDE generates a hypothetical answer document first and embeds it for retrieval.,1.0,1.0,0.0
+11,What does self-query retrieval extract from user queries?,A semantic query and metadata filters.,Self-query retrieval parses natural language into a semantic query plus metadata filters.,1.0,1.0,0.0
+12,What is the RRF scoring formula?,1 / (k + rank).,"The RRF scoring formula is 1 / (k + rank), with a default constant k = 60.",1.0,1.0,0.0
+13,What is the default constant k in RRF?,k = 60.,The default constant k in RRF is 60.,1.0,1.0,0.0
+14,Is BM25 a dense or sparse retrieval method?,Sparse keyword retrieval algorithm.,BM25 is a sparse keyword retrieval algorithm.,1.0,1.0,0.0
+15,What metrics does BM25 rely on?,Term frequency and inverse document frequency.,BM25 relies on term frequency and inverse document frequency.,1.0,1.0,0.0
+16,When is multi-hop RAG needed?,When initial retrieved context is incomplete and requires iterative retrieval.,Multi-hop RAG is needed when the initial context is incomplete.,1.0,1.0,0.0
+17,What happens during online RAG stages?,Retrieval and Generation happen online.,"During the online RAG stages, the system performs iterative retrieval rounds when the initial context is incomplete.",1.0,1.0,0.0
+18,How does RRF avoid score normalization?,By scoring documents based on rank positions using 1 / (k + rank).,"RRF avoids score normalization by using the formula 1 / (k + rank) with a default constant k = 60. This formula adjusts the score based on the rank of the document, effectively normalizing the scores to avoid the need for explicit normalization.",1.0,1.0,0.0
+19,Who invented the Python programming language?,Guido van Rossum.,I don't have enough information.,0.0,0.0,0.0
+20,What is the boiling point of water in Celsius?,100 degrees Celsius.,I don't have enough information.,0.0,0.0,0.0
