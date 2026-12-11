@@ -1,0 +1,1 @@
+ChromaDB stores vector embeddings and supports cosine similarity search with metadata filters.
