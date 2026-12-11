@@ -1,0 +1,7 @@
+﻿crewai
+litellm
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv

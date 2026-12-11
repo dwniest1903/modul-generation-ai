@@ -1,0 +1,8 @@
+﻿fastapi
+uvicorn
+langgraph
+langchain-core
+streamlit
+requests
+httpx
+python-dotenv
