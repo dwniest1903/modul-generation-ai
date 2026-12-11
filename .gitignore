@@ -1,0 +1,15 @@
+﻿# Environment & Secrets
+.env
+**/.env
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local Vector Stores & SQLite Databases
+*.db
+**/*.db
+**/chroma_db/
+rag_cli_db/
+rag_index_db/
