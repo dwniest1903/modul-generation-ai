@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "faithfulness": 1.0,
+    "answer_relevance": 0.8,
+    "hallucination": 1.0,
+    "conciseness": 1.0,
+    "n": 3
+  },
+  "results": [
+    {
+      "question": "Dari mana asal Tifa?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.8,
+      "hallucination": 1.0,
+      "conciseness": 1.0,
+      "judge_note": "one sentence"
+    },
+    {
+      "question": "Apa itu alat musik Sape?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.8,
+      "hallucination": 1.0,
+      "conciseness": 1.0,
+      "judge_note": "one sentence"
+    },
+    {
+      "question": "Dari mana asal Tifa?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.8,
+      "hallucination": 1.0,
+      "conciseness": 1.0,
+      "judge_note": "one sentence"
+    }
+  ],
+  "run_date": "2026-12-11",
+  "pairs_loaded_from_sqlite": 4
+}

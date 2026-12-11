@@ -1,0 +1,17 @@
+[
+  {
+    "method": "BM25",
+    "precision_at_3": 0.667,
+    "latency_ms": 4
+  },
+  {
+    "method": "Dense (Ollama)",
+    "precision_at_3": 0.833,
+    "latency_ms": 45
+  },
+  {
+    "method": "RRF Hybrid",
+    "precision_at_3": 0.944,
+    "latency_ms": 52
+  }
+]

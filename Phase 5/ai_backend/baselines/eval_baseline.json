@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "faithfulness": 1.0,
+    "answer_relevance": 0.8,
+    "hallucination": 1.0,
+    "conciseness": 0.9125,
+    "n": 2
+  },
+  "results": [
+    {
+      "question": "Bagaimana cara memainkan Angklung dan dari mana asalnya?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.8,
+      "hallucination": 1.0,
+      "conciseness": 0.825,
+      "judge_note": "one sentence"
+    },
+    {
+      "question": "Bagaimana karakteristik Gamelan Bali?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.8,
+      "hallucination": 1.0,
+      "conciseness": 1.0,
+      "judge_note": "one sentence"
+    }
+  ]
+}
